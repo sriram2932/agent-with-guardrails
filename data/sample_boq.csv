@@ -1,0 +1,15 @@
+trade,description,unit,quantity,rate
+Concrete,Grade 30 concrete in columns,m3,120,185.50
+Concrete,Grade 25 concrete in foundations,m3,200,162.00
+Concrete,Grade 30 concrete in beams,m3,85,192.00
+Reinforcement,High yield steel bars 12 mm,kg,4500,1.85
+Reinforcement,High yield steel bars 20 mm,kg,3200,1.78
+Reinforcement,Mesh reinforcement A393,kg,950,2.10
+Formwork,Formwork to columns,m2,340,48.00
+Formwork,Formwork to beams and slabs,m2,620,42.50
+Blockwork,Lightweight block wall 100 mm,m2,410,38.00
+Blockwork,Lightweight block wall 200 mm,m2,180,52.00
+Finishes,Cement sand screed 50 mm,m2,520,22.00
+Finishes,Tile flooring to common areas,m2,260,68.00
+M&E,Electrical conduit and wiring,lot,1,12500.00
+M&E,Plumbing pipework to toilets,lot,1,9800.00
